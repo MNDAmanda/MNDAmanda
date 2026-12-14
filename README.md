@@ -8,12 +8,12 @@
   
 </span>
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0C16F7&width=435&lines=A+student+of+Industrial+Automation;I+develop+code+applied+to+eletronics" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0C16F7&width=435&lines=A+student+of+Industrial+Automation;I+develop+code+applied+to+electronics" alt="Typing SVG" /></a>
 
 </p>
 
 <p align="center">
-  👩‍💻  Stack: <strong>Embedded Systems, Firmware Development and Eletronics / Hardware.</strong>
+  👩‍💻  Stack: <strong>Embedded Systems, Firmware Development and Electronics / Hardware.</strong>
 </p>
 
 <p align="center">
